@@ -1,0 +1,14 @@
+spring:
+
+  application:
+    name: spring-boot
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/employee_jdbc
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+logging:
+  level:
+    org.springframework.jdbc.core.JdbcTemplate: DEBUG
